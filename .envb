@@ -1,0 +1,40 @@
+APP_NAME=manzanaparts
+APP_ENV=local
+APP_KEY=base64:iZSOHO3RL/izOgWWPhclcb1DI+0pNU1N9PSur+6D5k4=
+APP_DEBUG=true
+APP_URL=http://localhost:8000
+
+# Configuración Argentina
+APP_LOCALE=es
+APP_FALLBACK_LOCALE=es
+APP_FAKER_LOCALE=es_AR
+APP_CURRENCY=ARS
+APP_TIMEZONE=America/Argentina/Buenos_Aires
+
+# Base de datos
+DB_CONNECTION="mysql"
+DB_HOST="127.0.0.1"
+DB_PORT="3306"
+DB_DATABASE="manzanarota"
+DB_USERNAME="root"
+DB_PASSWORD=""
+DB_PREFIX=
+
+# Session
+SESSION_DRIVER=file
+SESSION_LIFETIME=120
+
+# Cache
+CACHE_STORE=file
+
+# Mail (configurar después)
+MAIL_MAILER=smtp
+MAIL_HOST=mailtrap.io
+MAIL_PORT=2525
+MAIL_USERNAME=null
+MAIL_PASSWORD=null
+MAIL_ENCRYPTION=null
+
+# Otros
+FILESYSTEM_DISK=public
+QUEUE_CONNECTION=sync
